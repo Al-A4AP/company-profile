@@ -48,6 +48,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           <div className="hidden md:flex items-center gap-4">
             {isAuthenticated ? (
               <>
+                {user && (
+                  <span className="text-sm text-muted-foreground">
+                    {user.name ?? user.email}
+                  </span>
+                )}
                 <Link
                   to="/blog/create"
                   className="text-sm font-medium text-primary hover:underline"

@@ -85,7 +85,7 @@ export default function Services() {
       </section>
 
       {/* Services Detail */}
-      {services.map((s, i) => (
+      {services.map((s) => (
         <section key={s.title} className="border-b border-border">
           <div className="container mx-auto px-4 lg:px-8 py-20">
             <div className="grid grid-cols-1 lg:grid-cols-[1fr_1fr] gap-12">
